@@ -1,0 +1,136 @@
+.testimonials {
+  padding: 80px 0;
+  text-align: center;
+ 
+  color: white;
+}
+
+.testimonials h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: var(--title);
+}
+
+.testimonials p {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  color: var(--subtitle);
+  line-height: 1.5;
+}
+
+/* Slider container */
+.slider {
+  position: relative;
+  height: 200px;
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  overflow: hidden;
+}
+
+/* Each slide */
+.slide {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.5s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: white;
+  color: black;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.slide img.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial-text {
+  text-align: left;
+}
+
+.testimonial-text .quote {
+  font-size: 2rem;
+  color: #ff6600;
+}
+
+.testimonial-text p {
+  margin: 10px 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.testimonial-text h4 {
+  font-weight: bold;
+}
+
+.testimonial-text small {
+  color: gray;
+}
+
+/* Active slide */
+.activeSlide {
+  opacity: 1;
+  position: relative;
+  transform: scale(1);
+  z-index: 5;
+}
+
+/* Previous slide (left side) */
+.prevSlide {
+  opacity: 0.5;
+  transform: translateX(-120%) scale(0.8);
+  z-index: 1;
+}
+
+/* Next slide (right side) */
+.nextSlide {
+  opacity: 0.5;
+  transform: translateX(120%) scale(0.8);
+  z-index: 1;
+}
+
+/* Dots */
+.dots {
+  margin-top: 20px;
+}
+
+.dot {
+  display: inline-block;
+  width: 35px;
+  height: 10px;
+  background: #bbb;
+  border-radius: 30px;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.dot.active {
+  background: #ff6600;
+}
+
+@media (max-width: 768px) {
+  .slide {
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+
+  }
+
+  .testimonial-text {
+    text-align: center;
+  }
+  .testimonial-text .quote{
+    display: none;
+  }
+}

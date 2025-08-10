@@ -1,0 +1,145 @@
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2rem 0;
+  flex-wrap: wrap; /* يخلي المحتوى ينزل تحت لو الشاشة صغيرة */
+}
+
+.avatar-bg {
+  background: white;
+  border-radius: 50%;
+  padding: 8px;
+  display: inline-block;
+  border: 3px solid #FF8233;
+  box-shadow: 0 0 20px rgba(255, 165, 0, 0.4),
+              0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.avatar {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.about-content {
+  max-width: 500px;
+}
+
+/* النصوص */
+.about-content h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: var(--title);
+}
+
+.about-content p {
+  color: var(--subtitle);
+  margin-bottom: 2rem;
+  line-height: 1.5rem;
+}
+
+/* سكيلز */
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill p {
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+/* الرينج */
+.skill input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 5px;
+  background: #ddd;
+  outline: none;
+}
+
+.skill input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 5px;
+  background: linear-gradient(to right, #ff6600 var(--val), #ddd var(--val));
+}
+
+.skill input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  margin-top: -5px;
+  cursor: pointer;
+}
+
+.skill input[type="range"]::-moz-range-track {
+  height: 6px;
+  border-radius: 5px;
+  background: #ddd;
+}
+
+.skill input[type="range"]::-moz-range-progress {
+  height: 6px;
+  border-radius: 5px;
+  background: #ff6600;
+}
+
+.skill input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #ff6600;
+  border: 2px solid white;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* 📱 موبايل */
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .avatar {
+    width: 200px;
+    height: 200px;
+  }
+
+  .about-content {
+    max-width: 100%;
+  }
+
+  .about-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .about-content p {
+    font-size: 0.9rem;
+  }
+}
+
+/* 💻 تابلت */
+@media (max-width: 1024px) {
+  .about {
+    gap: 1.5rem;
+    padding: 1.5rem 1rem;
+  }
+
+  .avatar {
+    width: 220px;
+    height: 220px;
+  }
+
+  .about-content h2 {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,114 @@
+.hero {
+  
+  padding: 5rem 0;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  gap: 2rem; /* مسافة أكبر بين النص والصورة */
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text .intro {
+  font-size: 1rem;
+  color: var(--title);
+  margin-bottom: 10px;
+}
+
+.hero-text .name {
+  font-size: 1.3rem;
+  color: #FF8233;
+  font-weight: bold;
+  
+}
+
+.hero-text .job-title {
+  font-size: 4rem;
+  font-weight: bold;
+  color: var(--title);
+  margin: 0.5rem 0;
+  line-height: 1.2;
+}
+
+.hero-text .job-title span {
+  display: inline-block;
+  font-size: 4rem;
+  margin-left: 250px;
+}
+
+.hero-text .description {
+  color: var(--subtitle);
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.hire-btn {
+  background-color: #FF8233;
+  color: white;
+  padding: 0.5rem 2.5rem;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.hero-image {
+  text-align: center;
+
+}
+
+.avatar-bg {
+  background: white; /* الخلفية البيضا */
+  border-radius: 50%; /* الشكل دايرة */
+  padding: 8px; /* المسافة بين الصورة والبوردر */
+  display: inline-block;
+  border: 3px solid #FF8233; /* البوردر البرتقالي */
+  box-shadow: 0 0 20px rgba(255, 165, 0, 0.4),
+              0 4px 15px rgba(0, 0, 0, 0.2); /* شادو ناعم */
+}
+
+.hero-image .avatar {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.all-icons {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 1.3rem;
+  color: var(--subtitle);
+}
+
+.all-icons .icon:hover {
+  font-size: 1.4rem;
+  transition: 0.3s;
+  cursor: pointer;
+  color: var(--icon-hover);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+  .hero-text .job-title span {
+    margin-left:0;
+  }
+  
+}
